@@ -35,4 +35,9 @@ class Rectangle extends Forme {
 void main() {
   var cercle = Cercle(5);
   var rectangle = Rectangle(4, 6);
+
+  for (var forme in [cercle, rectangle]) {
+    forme.afficherMessage();
+    print('Aire : ${forme.calculerAire()}');
+  }
 }
