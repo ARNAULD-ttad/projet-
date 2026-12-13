@@ -37,4 +37,8 @@ void main() {
   catalogue.add(Livre('Le Petit Prince', 'Antoine de Saint-Exupéry'));
   catalogue.add(Film('Inception', 148));
   catalogue.add(Livre('1984', 'George Orwell'));
+
+  for (var media in catalogue) {
+    media.afficherType();
+  }
 }
