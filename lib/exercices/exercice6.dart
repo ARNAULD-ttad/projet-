@@ -27,3 +27,8 @@ class BaseDeDonnees implements Connectable {
     print('BaseDeDonnees : Déconnexion réussie.');
   }
 }
+
+void main() {
+  var serveur = ServeurAPI();
+  var bdd = BaseDeDonnees();
+}
