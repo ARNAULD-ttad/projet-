@@ -25,6 +25,12 @@ class Roman extends Livre {
   String genre;
 
   Roman(String titre, String auteur, this.genre) : super(titre, auteur);
+
+  @override
+  void afficherInfos() {
+    super.afficherInfos();
+    print('Genre: $genre');
+  }
 }
 
 void main() {
