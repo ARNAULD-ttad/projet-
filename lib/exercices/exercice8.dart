@@ -4,7 +4,11 @@ class Livre {
   String auteur;
   int _pages = 200;
 
-  Livre(this.titre, this.auteur);
+  static int totalLivres = 0;
+
+  Livre(this.titre, this.auteur) {
+    totalLivres++;
+  }
 
   int get pages => _pages;
 
