@@ -21,6 +21,12 @@ class Livre {
   }
 }
 
+class Roman extends Livre {
+  String genre;
+
+  Roman(String titre, String auteur, this.genre) : super(titre, auteur);
+}
+
 void main() {
   var livre1 = Livre('Le Petit Prince', 'Antoine de Saint-Exupéry');
   var livre2 = Livre('L\'Étranger', 'Albert Camus');
