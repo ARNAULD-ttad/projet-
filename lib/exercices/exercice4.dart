@@ -33,4 +33,8 @@ class Film extends Media {
 
 void main() {
   List<Media> catalogue = [];
+
+  catalogue.add(Livre('Le Petit Prince', 'Antoine de Saint-Exupéry'));
+  catalogue.add(Film('Inception', 148));
+  catalogue.add(Livre('1984', 'George Orwell'));
 }
