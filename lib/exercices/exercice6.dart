@@ -31,4 +31,8 @@ class BaseDeDonnees implements Connectable {
 void main() {
   var serveur = ServeurAPI();
   var bdd = BaseDeDonnees();
+
+  List<Connectable> services = [];
+  services.add(serveur);
+  services.add(bdd);
 }
