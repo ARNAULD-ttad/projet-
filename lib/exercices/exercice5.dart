@@ -1,2 +1,4 @@
 // Exercice 5 : Gestion des formes
-abstract class Forme {}
+abstract class Forme {
+  double calculerAire();
+}
