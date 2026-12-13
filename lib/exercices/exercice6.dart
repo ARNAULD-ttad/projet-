@@ -6,7 +6,9 @@ abstract class Connectable {
 
 class ServeurAPI implements Connectable {
   @override
-  void connecter(String utilisateur) {}
+  void connecter(String utilisateur) {
+    print('ServeurAPI : Connexion établie pour $utilisateur.');
+  }
 
   @override
   void deconnecter() {}
