@@ -4,4 +4,9 @@ class Point {
   double _y;
 
   Point(double x, double y) : _x = x, _y = y;
+
+  void move(double dx, double dy) {
+    _x += dx;
+    _y += dy;
+  }
 }
