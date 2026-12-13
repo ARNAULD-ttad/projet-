@@ -30,3 +30,7 @@ class Film extends Media {
     print('Ceci est un Film : $titre ($dureeMinutes minutes).');
   }
 }
+
+void main() {
+  List<Media> catalogue = [];
+}
