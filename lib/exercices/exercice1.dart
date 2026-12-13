@@ -1,2 +1,6 @@
 // Exercice 1 : L'usine de couleurs
-class Couleur {}
+class Couleur {
+  final int r; // Rouge
+  final int g; // Vert
+  final int b; // Bleu
+}
