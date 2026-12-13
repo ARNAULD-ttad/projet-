@@ -43,4 +43,14 @@ void main() {
   livre3.afficherInfos();
 
   Livre.afficherTotalLivres();
+
+  var roman1 = Roman('Les Misérables', 'Victor Hugo', 'Historique');
+  var roman2 = Roman('Le Silence des agneaux', 'Thomas Harris', 'Policier');
+  var roman3 = Roman('Dune', 'Frank Herbert', 'Science-fiction');
+
+  roman1.afficherInfos();
+  roman2.afficherInfos();
+  roman3.afficherInfos();
+
+  Livre.afficherTotalLivres();
 }
