@@ -7,4 +7,11 @@ class Compte {
 
   // Getter : solde formaté en dollars, ex. "150.00 $"
   String get solde => '${_solde.toStringAsFixed(2)} \$';
+
+  // Dépôt : ajoute le montant seulement s'il est positif
+  void depot(double montant) {
+    if (montant > 0) {
+      _solde += montant;
+    }
+  }
 }
