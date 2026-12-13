@@ -10,5 +10,7 @@ class Media {
 }
 
 class Livre extends Media {
-  Livre(String titre) : super(titre);
+  final String auteur;
+
+  Livre(String titre, this.auteur) : super(titre);
 }
