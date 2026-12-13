@@ -15,3 +15,9 @@ class Compte {
     }
   }
 }
+
+void main() {
+  var compte = Compte('CPT-001');
+  compte.depot(150);
+  print('Solde : ${compte.solde}');
+}
