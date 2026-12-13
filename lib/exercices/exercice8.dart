@@ -2,8 +2,11 @@
 class Livre {
   String titre;
   String auteur;
+  int _pages = 200;
 
   Livre(this.titre, this.auteur);
+
+  int get pages => _pages;
 
   void afficherInfos() {
     print('Titre: $titre, Auteur: $auteur');
