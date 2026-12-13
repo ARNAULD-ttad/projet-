@@ -31,3 +31,8 @@ class Rectangle extends Forme {
     return longueur * largeur;
   }
 }
+
+void main() {
+  var cercle = Cercle(5);
+  var rectangle = Rectangle(4, 6);
+}
