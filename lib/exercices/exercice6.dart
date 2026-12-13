@@ -35,4 +35,9 @@ void main() {
   List<Connectable> services = [];
   services.add(serveur);
   services.add(bdd);
+
+  for (var service in services) {
+    service.connecter('utilisateur');
+    service.deconnecter();
+  }
 }
