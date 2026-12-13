@@ -4,4 +4,8 @@ class Livre {
   String auteur;
 
   Livre(this.titre, this.auteur);
+
+  void afficherInfos() {
+    print('Titre: $titre, Auteur: $auteur');
+  }
 }
