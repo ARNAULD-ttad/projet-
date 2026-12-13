@@ -1,2 +1,4 @@
 // Exercice 7 : Le compteur de tâches simples
-class Tache {}
+class Tache {
+  String description = '';
+}
