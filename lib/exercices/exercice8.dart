@@ -15,6 +15,10 @@ class Livre {
   void afficherInfos() {
     print('Titre: $titre, Auteur: $auteur');
   }
+
+  static void afficherTotalLivres() {
+    print('Nombre total de livres : $totalLivres');
+  }
 }
 
 void main() {
@@ -25,4 +29,6 @@ void main() {
   livre1.afficherInfos();
   livre2.afficherInfos();
   livre3.afficherInfos();
+
+  Livre.afficherTotalLivres();
 }
