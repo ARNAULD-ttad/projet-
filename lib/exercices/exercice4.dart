@@ -8,3 +8,7 @@ class Media {
     print('Ceci est un média générique.');
   }
 }
+
+class Livre extends Media {
+  Livre(String titre) : super(titre);
+}
